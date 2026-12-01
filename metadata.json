@@ -1,0 +1,6 @@
+{
+  "name": "ميزون عود | Maison Oud — بوتيك العطور والعود الفاخر",
+  "description": "نموذج تجريبي لمتجر ميزون عود للعطور الشرقية ودهن العود الفاخر والبخور والهدايا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
